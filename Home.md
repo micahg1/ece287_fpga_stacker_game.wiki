@@ -3,7 +3,7 @@ By Micah Granadino
 ## **High-Level Description**
 The goal was to create a simple stacker game that works on a field programmable board (FPGA). 
 ## **Background**
-_Stacker_ is an arcade game that challenges players to stack moving blocks in a straight line to build a tower and reach the top of the screen. The game consists of a vertical display grid and a moving platform of blocks that players attempt to align perfectly as it moves horizontally across the screen. As the player progresses, the blocks move faster, increasing the challenge of precise timing. The game ends if no blocks remain after a failed alignment.
+**_Stacker_** is an arcade game that challenges players to stack moving blocks in a straight line to build a tower and reach the top of the screen. The game consists of a vertical display grid and a moving platform of blocks that players attempt to align perfectly as it moves horizontally across the screen. As the player progresses, the blocks move faster, increasing the challenge of precise timing. The game ends if no blocks remain after a failed alignment.
 ## **Design Description**
 In order to implement this 
 ## **Presentation of Results**
