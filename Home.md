@@ -5,7 +5,13 @@ The goal was to create a simple stacker game that works on a field programmable 
 ## **Background**
 **_Stacker_** is an arcade game that challenges players to stack moving blocks in a straight line to build a tower and reach the top of the screen. The game consists of a vertical display grid and a moving platform of blocks that players attempt to align perfectly as it moves horizontally across the screen. As the player progresses, the blocks move faster, increasing the challenge of precise timing. The game ends if no blocks remain after a failed alignment.
 ## **Design Description**
-In order to implement this 
+To implement this game, a finite state machine (FSM) was designed to manage three main groups of states: moving blocks to the right, moving blocks to the left, and stopping the blocks on the current row.
+
+The first two groups handle the animation of blocks, shifting them based on the 16-bit value assigned to the `curr_row` variable `16'b0000001111000000`. The FSM operates through a sequence of states: `WAIT`, `SHIFT`, `RPT` (repeat), `DRAW`, and `END`.
+
+A counter determines the number of repetitions in the RPT state before transitioning to SHIFT, where the bits in `curr_row` shift either right or left. Blocks are displayed on the screen based on their positions based on the virtual pixel index. If the most significant bit (MSB) or least significant bit (LSB) of curr_row is 1, the direction reverses. The `SHIFT` state concludes when the player presses a button.
+
+Pressing the button moves the FSM to a "row processing" state group responsible for game logic. This compares the current row with the previous row using a bitwise `&` operator to determine overlapping bits. Remaining overlapping blocks are set to the current row, and the game continues. If no overlapping blocks remain, the game ends with a losing indication of the light on the board. Reaching the top of the screen with a sufficient number of blocks results in a winning condition, signaled by a different light.
 ## **Presentation of Results**
 [Demonstration Link](https://youtu.be/UHpSS0TTxUQ)
 
