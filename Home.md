@@ -11,7 +11,7 @@ The first two groups handle the animation of blocks, shifting them based on the 
 
 A counter determines the number of repetitions in the RPT state before transitioning to SHIFT, where the bits in `curr_row` shift either right or left. Blocks are displayed on the screen based on their positions based on the virtual pixel index. If the most significant bit (MSB) or least significant bit (LSB) of curr_row is 1, the direction reverses. The `SHIFT` state concludes when the player presses a button.
 
-Pressing the button moves the FSM to a "row processing" state group responsible for game logic. This compares the current row with the previous row using a bitwise `&` operator to determine overlapping bits. Remaining overlapping blocks are set to the current row, and the game continues. If no overlapping blocks remain, the game ends with a losing indication of the light on the board. Reaching the top of the screen with a sufficient number of blocks results in a winning condition, signaled by a different light.
+Pressing the button moves the FSM to a row processing state group responsible for game logic. This compares the current row with the previous row using a bitwise `&` operator to determine overlapping bits. Remaining overlapping blocks are set to the current row, and the game continues. If no overlapping blocks remain, the game ends with a losing indication of the light on the board. Reaching the top of the screen with a sufficient number of blocks results in a winning condition, signaled by a different light.
 ## **Presentation of Results**
 [Demonstration Link](https://youtu.be/UHpSS0TTxUQ)
 
