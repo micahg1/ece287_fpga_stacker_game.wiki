@@ -13,4 +13,4 @@ In order to implement this
 
 ![image](https://github.com/user-attachments/assets/0d975426-5fe0-4ac9-91e2-fb5e0891ec8f)
 ## **Conclusion**
-The Simple Stacker Game was successfully created on the FPGA. In the span of a few weeks, I was able to implement and complete the final project using skills and resources gained from the ece287 labs.  
+The Simple Stacker Game was successfully created on the FPGA. In the span of a few weeks, I was able to implement and complete the final project using skills and resources gained from the ECE287 labs.  
