@@ -14,3 +14,5 @@ In order to implement this
 ![image](https://github.com/user-attachments/assets/0d975426-5fe0-4ac9-91e2-fb5e0891ec8f)
 ## **Conclusion**
 The Simple Stacker Game was successfully created on the FPGA. In the span of a few weeks, I was able to implement and complete the final project using skills and resources gained from the ECE287 labs.  
+## **Citations**
+* Utilized Prof. Jamieson's [VGA_ON_DE1_SOC_2024.zip](https://miamioh.instructure.com/files/33479708/download?download_frd=1) Rickroll Folder 
