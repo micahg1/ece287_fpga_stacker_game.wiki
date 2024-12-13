@@ -10,6 +10,7 @@ In order to implement this
 [Demonstration Link](https://youtu.be/UHpSS0TTxUQ)
 
 [Presentation Link](https://docs.google.com/presentation/d/1d4UEsHCM6q2W1maMhoL606Iej-_W8gWb70ldDW4stCY/edit?usp=sharing)
+
 ![image](https://github.com/user-attachments/assets/0d975426-5fe0-4ac9-91e2-fb5e0891ec8f)
 ## **Conclusion**
 The Simple Stacker Game was successfully created on the FPGA. In the span of a few weeks, I was able to implement the final project using skills and resources taken from the course labs.  
