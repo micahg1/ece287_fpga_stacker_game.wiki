@@ -7,7 +7,8 @@ The goal was to create a simple stacker game that works on a field programmable 
 ## **Design Description**
 To implement this game, a finite state machine (FSM) was designed to manage three main groups of states: moving blocks to the right, moving blocks to the left, and stopping the blocks on the current row.
 
-The first two groups handle the animation of blocks, shifting them based on the 16-bit value assigned to the `curr_row` variable, (e.g.,  `curr_row <= 16'b0000001111000000`). The number of blocks on each row (16-bits in this case) corresponds to the 16 by 12 grid size set by `VIRTUAL_PIXEL_WIDTH` and `VIRTUAL_PIXEL_HEIGHT`. The FSM operates through a sequence of states: `WAIT`, `SHIFT`, `RPT` (repeat), `DRAW`, and `END`.
+The first two groups handle the animation of blocks, shifting them based on the 16-bit value assigned to the `curr_row` variable, (e.g.,  `curr_row <= 16'b0000001111000000`). The number of blocks on each row (16-bits in this case) corresponds to the 16 by 12 grid size set by `VIRTUAL_PIXEL_WIDTH` and `VIRTUAL_PIXEL_HEIGHT`. 
+The FSM operates through a sequence of states: `WAIT`, `SHIFT`, `RPT` (repeat), `DRAW`, and `END`.
 
 A counter determines the number of repetitions in the `RPT` state before transitioning to `SHIFT`, where the bits in `curr_row` shift either right or left. Blocks are displayed on the screen based on their positions based on the virtual pixel index. If the most significant bit (MSB) or least significant bit (LSB) of curr_row is 1, the direction reverses. The `SHIFT` state concludes when the player presses a button.
 
