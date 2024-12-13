@@ -1,4 +1,4 @@
-# **FPGA Stacker Game**
+# **ECE287 FPGA Stacker Game**
 By Micah Granadino
 ## **High-Level Description**
 The goal was to create a simple stacker game that works on a field programmable board (FPGA). 
